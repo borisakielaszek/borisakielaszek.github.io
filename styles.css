@@ -198,3 +198,6 @@ article,#livres .book-block{background:#38332f;border-color:#62594f}
  .online-game-cta{aspect-ratio:auto!important;min-height:260px!important;background-size:cover!important;background-position:center!important;}
  .online-game-cta .links a{left:18%!important;right:18%!important;top:70%!important;bottom:9%!important;}
 }
+
+/* Game categories and expandable video game catalogue */
+#jeux .game-category{scroll-margin-top:100px;margin-top:32px}#jeux .game-category + .game-category{border-top:1px solid #62594f;padding-top:32px;margin-top:48px}#jeux .game-category>h3{font-size:clamp(1.4rem,3vw,2rem);margin:0 0 20px}#jeux .video-projects{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}#jeux .video-project{border:1px solid #62594f;border-radius:5px;padding:clamp(18px,3vw,30px);min-width:0}#jeux .game-copy h4{font-size:1.3rem;margin:0 0 12px}#jeux .video-project .game-cover img{border-radius:4px}#jeux .video-project .game-cover{width:100%;max-width:480px}#jeux .video-project video,#jeux .video-project iframe{display:block;width:100%;max-width:960px;aspect-ratio:16/9;border:0;margin:20px auto 0}#jeux #jeux-societe>article{background:transparent;border:0;padding:8px 0}@media(max-width:700px){#jeux .game-category{scroll-margin-top:20px}#jeux .video-project .game-cover{margin:0 auto}#jeux .game-category + .game-category{margin-top:32px;padding-top:24px}}
